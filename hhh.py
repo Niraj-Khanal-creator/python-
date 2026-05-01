@@ -18,3 +18,11 @@ print(-3%2)
 print(7-2)
 
 print(2**3)
+
+print(20<30<5)
+
+print(20<30>5)
+print(ord('a'))
+print(chr(97))
+print('komal'>'yadav')
+
